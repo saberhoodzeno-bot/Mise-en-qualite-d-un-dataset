@@ -1,0 +1,11 @@
+# Données volumineuses
+data/raw/
+data/processed/
+*.zip
+*.duckdb
+*.duckdb.wal
+
+# Python
+__pycache__/
+.venv/
+.env
